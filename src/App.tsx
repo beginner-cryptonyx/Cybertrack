@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import { Home } from "./pages/Home";
 import ServicePage from "./pages/ServicePage";
-import Nav from "./components/Nav";
+import Nav from "./components/navigation/Nav";
 import ReachUs from "./pages/ReachUs";
 import AboutUs from "./pages/AboutUs";
 

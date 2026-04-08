@@ -90,7 +90,7 @@ export default function ReachUs() {
     <div className="flex flex-col">
       <div className="px-10 mt-25 z-10 min-h-screen flex flex-row align-middle items-start">
         <div className="w-[60%]">
-          <form action="" className="grid grid-cols-2 gap-x-7">
+          <form action="#" className="grid grid-cols-2 gap-x-7">
             {/* <div className="flex flex-col justtify-center items-center"> */}
             <h1 className="text-center text-xl font-bold col-span-2 mb-5">
               Lets get in touch

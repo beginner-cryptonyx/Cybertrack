@@ -55,12 +55,12 @@ export default function Hero() {
         </p>
 
         <div className="flex gap-4 mt-6">
-          <button className="group bg-cyber-blue hover:bg-blue-600 md:px-7 md:w-fit w-full md:py-3.5 py-2.5 mx-5 md:mx-0 rounded-lg font-semibold shadow-xl shadow-blue-500/20 cursor-pointer hover:scale-[101%] transition-all duration-300 hover:-translate-y-0.5">
+          <a href="/reach-us" className="group bg-cyber-blue hover:bg-blue-600 md:px-7 md:w-fit w-full md:py-3.5 py-2.5 mx-5 md:mx-0 rounded-lg font-semibold shadow-xl shadow-blue-500/20 cursor-pointer hover:scale-[101%] transition-all duration-300 hover:-translate-y-0.5">
             Get a Quote{" "}
             <span className="group-hover:translate-x-3 inline-block transition-all duration-300">
               →
             </span>
-          </button>
+          </a>
 
           <button className="border hidden md:block border-white/30 backdrop-blur px-6 py-3 rounded-lg hover:scale-[101%] transition-all duration-300 hover:-translate-y-0.5">
             Our Services

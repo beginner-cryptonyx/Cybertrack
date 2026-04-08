@@ -54,7 +54,7 @@ export default function DesktopNav() {
           </div>
         </li>
         <li className="nav-item">
-          <Link to={"/about"} className={`${isActive("/about") ? activeClass : inactiveClass}`}>
+          <Link to={"/about"} className={`${isActive("/about-us") ? activeClass : inactiveClass}`}>
             About us
           </Link>
         </li>

@@ -10,6 +10,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import ResponsiveView from "../components/ResponsiveView";
+import { Link } from "react-router-dom";
 
 export default function AboutUs() {
   const whyChooseUs = [
@@ -173,7 +174,7 @@ export default function AboutUs() {
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Our Services
           </h2>
-          <div className="w-16 h-1 bg-gradient-to-r from-cyber-blue to-cyber-teal rounded-full"></div>
+          <div className="w-16 h-1 bg-linear-to-r from-cyber-blue to-cyber-teal rounded-full"></div>
         </div>
         <p className="text-gray-400 mb-8 max-w-2xl">
           We specialize in comprehensive technology solutions designed to
@@ -185,10 +186,10 @@ export default function AboutUs() {
               service.icon as keyof typeof Icons
             ] as React.ElementType;
             return (
-              <a
-                href={`services/${service.slug}`}
+              <Link
+                to={`/services/${service.slug}`}
                 key={service.slug}
-                className="group flex items-start gap-4 p-6 bg-gradient-to-br from-cyber-navy-2/30 to-cyber-navy/20 border border-gray-700/30 rounded-lg hover:border-cyber-blue/40 hover:bg-gradient-to-br hover:from-cyber-navy-2/50 transition-all duration-300"
+                className="group flex items-start gap-4 p-6 bg-linear-to-br from-cyber-navy-2/30 to-cyber-navy/20 border border-gray-700/30 rounded-lg hover:border-cyber-blue/40 hover:bg-gradient-to-br hover:from-cyber-navy-2/50 transition-all duration-300"
               >
                 <div className="w-12 h-12 rounded-lg bg-cyber-blue/20 border border-cyber-blue/40 flex items-center justify-center shrink-0 group-hover:bg-cyber-blue/30 transition-colors">
                   <Icon className="w-6 h-6 text-cyber-blue" />
@@ -202,7 +203,7 @@ export default function AboutUs() {
                       "Comprehensive solutions tailored to your needs"}
                   </p>
                 </div>
-              </a>
+              </Link>
             );
           })}
         </div>
@@ -210,8 +211,8 @@ export default function AboutUs() {
 
       {/* CTA Section */}
       <div className="py-16 px-4 max-w-4xl mx-auto ">
-        <div className="relative bg-gradient-to-r from-cyber-blue/20 via-cyber-navy/40 to-cyber-teal/20 border border-cyber-blue/40 rounded-xl p-12 overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-cyber-blue/10 to-transparent"></div>
+        <div className="relative bg-linear-to-r from-cyber-blue/20 via-cyber-navy/40 to-cyber-teal/20 border border-cyber-blue/40 rounded-xl p-12 overflow-hidden">
+          <div className="absolute inset-0 bg-linear-to-br from-cyber-blue/10 to-transparent"></div>
           <div className="relative z-10 text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
               Ready to Transform Your Technology?
@@ -222,7 +223,7 @@ export default function AboutUs() {
               expectations.
             </p>
             <button
-              className="group inline-flex items-center gap-3 bg-gradient-to-r from-cyber-blue to-cyber-blue/80 hover:from-cyber-blue/90 hover:to-cyber-blue/70 text-white font-semibold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105 shadow-lg shadow-cyber-blue/30"
+              className="group inline-flex items-center gap-3 bg-linear-to-r from-cyber-blue to-cyber-blue/80 hover:from-cyber-blue/90 hover:to-cyber-blue/70 text-white font-semibold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105 shadow-lg shadow-cyber-blue/30"
             >
               Get a Quote
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />

@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+
+  --color-border: var(--border);
+
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+
+  --color-secondary: var(--secondary);
+}
+
+:root,
+[data-mode="dark"] {
+  --background: #211F3B;
+
+  --surface: #29264A;
+  --surface-hover: #333059;
+
+  --border: #454061;
+
+  --text: #FFFFFF;
+  --text-muted: #BAB8C7;
+}
+
+[data-mode="light"] {
+  --background: #F7F7FC;
+
+  --surface: #E3E3E3;
+  --surface-hover: #D1D1D1;
+
+  --border: #A1A1A1;
+
+  --text: #000D29;
+  --text-muted: #667085;
+}
+
+[data-theme="base"] {
+  --primary: #086BD6;
+  --secondary: #2BD4E0;
+}
+
+[data-mode="dark"][data-theme="base"] {
+  --primary-hover: #54DBED;
+}
+
+[data-mode="light"][data-theme="base"] {
+  --primary-hover: #086BD6;
+}
+
+/* Cyberpunk Crimson */
+[data-theme="crimson"] {
+  --primary: #FF004D;
+  --secondary: #2BD4E0;
+}
+
+[data-mode="dark"][data-theme="crimson"] {
+  --primary-hover: #FF3370;
+}
+
+[data-mode="light"][data-theme="crimson"] {
+  --primary-hover: #CF0033;
+}
+
+/* Cyberpunk Emerald */
+[data-theme="emerald"] {
+  --primary: #00FF9C;
+  --secondary: #9400FF;
+}
+
+[data-mode="dark"][data-theme="emerald"] {
+  --primary-hover: #33FFB0;
+}
+
+[data-mode="light"][data-theme="emerald"] {
+  --primary-hover: #03DEA8;
+}
+
+
+/* Cyberpunk Astral */
+[data-theme="astral"] {
+  --primary: #9400FF;
+  --secondary: #FFE800;
+}
+
+[data-mode="dark"][data-theme="astral"] {
+  --primary-hover: #A833FF;
+}
+
+[data-mode="light"][data-theme="astral"] {
+  --primary-hover: #5E059E;
+}
+
+/* Cyberpunk Ocean */
+[data-theme="ocean"] {
+  --primary: #2BD4E0;
+  --secondary: #FF004D;
+}
+
+[data-mode="dark"][data-theme="ocean"] {
+  --primary-hover: #54DBED;
+}
+
+[data-mode="light"][data-theme="ocean"] {
+  --primary-hover: #12B0BD;
+}
+
+/* Cyberpunk Sun */
+[data-theme="sun"] {
+  --primary: #FFE800;
+  --secondary: #9400FF;
+}
+
+[data-mode="dark"][data-theme="sun"] {
+  --primary-hover: #FFE800;
+}
+
+[data-mode="light"][data-theme="sun"] {
+  --primary-hover: #FFAD00;
+}

@@ -1,3 +1,7 @@
+import { useParams } from "react-router";
+
+
 export default function ServiceDetail(){
-    return "Service Detail"
+    let { slug } = useParams()
+    return `Service Detail for ${slug}`
 }

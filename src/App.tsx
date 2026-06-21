@@ -4,6 +4,7 @@ import ServicePage from "./pages/ServicePage";
 import Nav from "./components/navigation/Nav";
 import ReachUs from "./pages/ReachUs";
 import AboutUs from "./pages/AboutUs";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path="/services/:slug" element={<ServicePage />} />
         <Route path="/reach-us" element={<ReachUs />} />
         <Route path="/about-us" element={<AboutUs />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </div>
   );

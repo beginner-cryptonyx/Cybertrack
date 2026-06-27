@@ -1,7 +1,7 @@
 import type { HTMLAttributes } from "react";
 import Icon, {type IconName} from "./Icon";
 
-interface CardProps extends HTMLAttributes<HTMLDivElement> {
+export interface CardProps extends HTMLAttributes<HTMLDivElement> {
   icon: IconName;
   title: string;
   description?: string;

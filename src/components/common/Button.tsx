@@ -6,6 +6,7 @@ const buttonVariants = cva(
   [
     "inline-flex items-center justify-center",
     "rounded-lg",
+    "cursor-pointer",
     "font-medium",
     "transition-all duration-300",
     "focus:outline-none",
@@ -14,6 +15,7 @@ const buttonVariants = cva(
     "disabled:opacity-50",
     "disabled:cursor-not-allowed",
     "disabled:hover:scale-100",
+    "disabled:cursor-auto",
   ],
   {
     variants: {

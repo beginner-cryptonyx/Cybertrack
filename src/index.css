@@ -48,7 +48,7 @@
 }
 
 [data-mode="dark"][data-theme="base"] {
-  --primary-hover: #54DBED;
+  --primary-hover: #54b5ed;
 }
 
 [data-mode="light"][data-theme="base"] {

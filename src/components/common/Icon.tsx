@@ -6,6 +6,8 @@ type IconProps = {
   className?: string;
 };
 
+export type IconName = keyof typeof Icons;
+
 export default function Icon({ name, className }: IconProps) {
   const LucideIcon = Icons[name] as React.ElementType;
 

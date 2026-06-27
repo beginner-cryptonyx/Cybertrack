@@ -4,7 +4,7 @@ import { ShowcaseSection } from "../../components/dev/ShowcaseSection";
 export default function Components() {
   return (
     <ShowcaseSection title="Common">
-      <Button></Button>
+      <Button variant={"primary"}>Primary</Button>
     </ShowcaseSection>
   );
 }

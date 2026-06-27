@@ -2,6 +2,39 @@ import Button from "../../components/common/Button";
 import Card from "../../components/common/Card";
 import { ShowcaseSection } from "../../components/dev/ShowcaseSection";
 import CTABanner from "../../components/sections/CTA";
+import Table from "../../components/sections/Table";
+
+export const featuresTableData = {
+  leftHeading: "Feature",
+  rightHeading: "Description",
+  items: [
+    {
+      heading: "Real-time Collaboration",
+      description:
+        "Edit documents simultaneously with your team members with low-latency syncing and live cursor presence.",
+    },
+    {
+      heading: "Advanced Analytics",
+      description:
+        "Gain deep insights into user behavior with customizable dashboards, automated weekly reports, and data export features.",
+    },
+    {
+      heading: "End-to-End Encryption",
+      description:
+        "Your data is secured with AES-256 encryption both at rest and in transit. We prioritize your privacy above all else.",
+    },
+    {
+      heading: "Automated Workflows",
+      description:
+        "Connect your favorite tools and automate repetitive tasks with our intuitive drag-and-drop builder.",
+    },
+    {
+      heading: "24/7 Priority Support",
+      description:
+        "Get round-the-clock access to our dedicated engineering support team via live chat, email, or phone.",
+    },
+  ],
+};
 
 export default function Components() {
   return (
@@ -12,9 +45,18 @@ export default function Components() {
       <ShowcaseSection title="Section">
         CTA
         <CTABanner></CTABanner>
-        <Card icon="AlignHorizontalDistributeCenterIcon" title="Good morning" description={"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam aliquet pretium interdum. Aliquam erat volutpat. Duis feugiat neque non elementum semper. Sed pharetra, nulla vitae tristique tempus, leo magna egestas arcu, quis ultrices ante ex id ante. Aenean sed tincidunt nulla, a vulputate ipsum. Integer eu dui rhoncus, molestie mi eu, luctus eros. "}></Card>
-        Card grid:
-        
+        <Card
+          icon="AlignHorizontalDistributeCenterIcon"
+          title="Good morning"
+          description={
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam aliquet pretium interdum. Aliquam erat volutpat. Duis feugiat neque non elementum semper. Sed pharetra, nulla vitae tristique tempus, leo magna egestas arcu, quis ultrices ante ex id ante. Aenean sed tincidunt nulla, a vulputate ipsum. Integer eu dui rhoncus, molestie mi eu, luctus eros. "
+          }
+        ></Card>
+        <Table
+          leftHeading={featuresTableData.leftHeading}
+          rightHeading={featuresTableData.rightHeading}
+          items={featuresTableData.items}
+        />
       </ShowcaseSection>
     </>
   );

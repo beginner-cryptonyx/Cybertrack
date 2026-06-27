@@ -5,6 +5,7 @@
 
   --color-surface: var(--surface);
   --color-surface-hover: var(--surface-hover);
+  --color-surface-subtle: var(--surface-subtle); /* Added subtle surface token */
 
   --color-border: var(--border);
 
@@ -23,6 +24,7 @@
 
   --surface: #29264A;
   --surface-hover: #333059;
+  --surface-subtle: #252443; /* Default dark fallback */
 
   --border: #454061;
 
@@ -35,6 +37,7 @@
 
   --surface: #E3E3E3;
   --surface-hover: #D1D1D1;
+  --surface-subtle: #F0F0F5; /* Default light fallback */
 
   --border: #A1A1A1;
 
@@ -42,6 +45,7 @@
   --text-muted: #667085;
 }
 
+/* Base Theme (Cyberpunk Blue) */
 [data-theme="base"] {
   --primary: #086BD6;
   --secondary: #2BD4E0;
@@ -49,10 +53,12 @@
 
 [data-mode="dark"][data-theme="base"] {
   --primary-hover: #54b5ed;
+  --surface-subtle: #242A4A; /* Subtle Blue Tint */
 }
 
 [data-mode="light"][data-theme="base"] {
   --primary-hover: #086BD6;
+  --surface-subtle: #EFF5FC; /* Subtle Light Blue Tint */
 }
 
 /* Cyberpunk Crimson */
@@ -63,10 +69,12 @@
 
 [data-mode="dark"][data-theme="crimson"] {
   --primary-hover: #FF3370;
+  --surface-subtle: #2C1A2E; /* Subtle Crimson Tint */
 }
 
 [data-mode="light"][data-theme="crimson"] {
   --primary-hover: #CF0033;
+  --surface-subtle: #FFF0F3; /* Subtle Light Crimson Tint */
 }
 
 /* Cyberpunk Emerald */
@@ -77,12 +85,13 @@
 
 [data-mode="dark"][data-theme="emerald"] {
   --primary-hover: #33FFB0;
+  --surface-subtle: #192D2B; /* Subtle Emerald Tint */
 }
 
 [data-mode="light"][data-theme="emerald"] {
   --primary-hover: #03DEA8;
+  --surface-subtle: #EEFFF6; /* Subtle Light Emerald Tint */
 }
-
 
 /* Cyberpunk Astral */
 [data-theme="astral"] {
@@ -92,10 +101,12 @@
 
 [data-mode="dark"][data-theme="astral"] {
   --primary-hover: #A833FF;
+  --surface-subtle: #271A3B; /* Subtle Purple Tint */
 }
 
 [data-mode="light"][data-theme="astral"] {
   --primary-hover: #5E059E;
+  --surface-subtle: #F6EFFF; /* Subtle Light Purple Tint */
 }
 
 /* Cyberpunk Ocean */
@@ -106,10 +117,12 @@
 
 [data-mode="dark"][data-theme="ocean"] {
   --primary-hover: #54DBED;
+  --surface-subtle: #1C2B38; /* Subtle Ocean Cyan Tint */
 }
 
 [data-mode="light"][data-theme="ocean"] {
   --primary-hover: #12B0BD;
+  --surface-subtle: #EFFFFF; /* Subtle Light Cyan Tint */
 }
 
 /* Cyberpunk Sun */
@@ -120,8 +133,10 @@
 
 [data-mode="dark"][data-theme="sun"] {
   --primary-hover: #FFE800;
+  --surface-subtle: #2A271E; /* Subtle Gold/Warm Tint */
 }
 
 [data-mode="light"][data-theme="sun"] {
   --primary-hover: #FFAD00;
+  --surface-subtle: #FFFEEF; /* Subtle Light Yellow Tint */
 }

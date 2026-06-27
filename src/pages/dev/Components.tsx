@@ -3,6 +3,7 @@ import Card from "../../components/common/Card";
 import { ShowcaseSection } from "../../components/dev/ShowcaseSection";
 import CTABanner from "../../components/sections/CTA";
 import Table from "../../components/sections/Table";
+import VerticalTabs from "../../components/sections/VerticalTabs";
 
 export const featuresTableData = {
   leftHeading: "Feature",
@@ -36,6 +37,25 @@ export const featuresTableData = {
   ],
 };
 
+export const tabItemsData = [
+  {
+    title: "Profile Settings",
+    content: "Manage your public profile, update your avatar, change your display name, and configure your bio settings.",
+  },
+  {
+    title: "Security & Privacy",
+    content: "Update your password, enable two-factor authentication (2FA), and manage active sessions across your devices.",
+  },
+  {
+    title: "Notifications",
+    content: "Choose when and how you want to be alerted. Customize email, desktop push notifications, and SMS alerts.",
+  },
+  {
+    title: "Billing & Plans",
+    content: "View your current subscription, update payment methods, download past invoices, and upgrade your plan.",
+  },
+];
+
 export default function Components() {
   return (
     <>
@@ -57,6 +77,8 @@ export default function Components() {
           rightHeading={featuresTableData.rightHeading}
           items={featuresTableData.items}
         />
+
+        <VerticalTabs items={tabItemsData}></VerticalTabs>
       </ShowcaseSection>
     </>
   );
